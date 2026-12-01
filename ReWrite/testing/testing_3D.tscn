@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://fxpsxt3tx30d"]
+
+[ext_resource type="Texture2D" uid="uid://dryucu2fyoqmf" path="res://testing/proto_textures/PNG/Dark/texture_04.png" id="1_j2rqm"]
+[ext_resource type="PackedScene" uid="uid://4hqwwmofl48x" path="res://player/player.tscn" id="2_u5316"]
+[ext_resource type="PackedScene" uid="uid://dwglptifncyhj" path="res://enemies/generic/generic_bounce_enemy.tscn" id="3_gwxyu"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_u5316"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_gwxyu"]
+sky_material = SubResource("ProceduralSkyMaterial_u5316")
+
+[sub_resource type="Environment" id="Environment_p06h8"]
+background_mode = 2
+sky = SubResource("Sky_gwxyu")
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u5316"]
+albedo_texture = ExtResource("1_j2rqm")
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gwxyu"]
+size = Vector3(50, 2, 50)
+
+[node name="Testing" type="Node3D" unique_id=1003977906]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1684959187]
+environment = SubResource("Environment_p06h8")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=57714951]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=779322918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -25, 0)
+material_override = SubResource("StandardMaterial3D_u5316")
+use_collision = true
+size = Vector3(50, 50, 50)
+
+[node name="Player" parent="." unique_id=374208359 instance=ExtResource("2_u5316")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="TestingArea" type="Area3D" parent="." unique_id=1670187807]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TestingArea" unique_id=580378971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_gwxyu")
+
+[node name="GenericBounceEnemy" parent="." unique_id=9866836 node_paths=PackedStringArray("player_node", "follow_area") instance=ExtResource("3_gwxyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.884, 0.5, -0.271)
+player_node = NodePath("../Player")
+follow_area = NodePath("../TestingArea")

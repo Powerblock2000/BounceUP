@@ -1,0 +1,13 @@
+4/4 85 bpm
+
+ignore Master and main bus
+
+Loop:
+	MainMenuPt2 X 2 (Plays twice)
+	MainMenuPt3 X 2
+	MainMenuPt4 X 2
+	MainMenuPt5 X 2
+	MainMenuPt6 X 2
+	MainMenuPt7 X 2
+	EndingPt1 X 2
+	EndingPt2 X 2

@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Friction - https://friction.graphics -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <rect fill="rgba(0, 0, 0, 0)" height="2160" width="3840"/>
+ <g transform="translate(822.279 390.471)">
+  <g transform="translate(761.106 400.176)">
+   <g transform="rotate(0)">
+    <g transform="scale(2.25721 1)">
+     <g transform="scale(1 2.25721)">
+      <g transform="skewX(0) skewY(0)">
+       <g transform="translate(-822.279 -390.471)" opacity="1">
+        <g id="Group">
+         <g transform="translate(74.9386 0)">
+          <g transform="translate(0 244.917)">
+           <g>
+            <animateTransform calcMode="spline" type="translate" dur="4.98333s" keyTimes="0;0;0.0267559;1" attributeName="transform" values="89.576 0;89.576 0;298.686 0;298.686 0" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+            <g>
+             <animateTransform calcMode="spline" type="translate" dur="4.98333s" keyTimes="0;0;0.0267559;1" attributeName="transform" values="0 60.3417;0 60.3417;0 302.724;0 302.724" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+             <g>
+              <animateTransform calcMode="spline" type="rotate" dur="4.98333s" keyTimes="0;0;0.0267559;1" attributeName="transform" values="30;30;0;0" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+              <g transform="scale(3 1)">
+               <g transform="scale(1 3)">
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-74.9386 0)" opacity="1">
+                   <g transform="translate(0 -244.917)">
+                    <path stroke-width="4.40791" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="bevel" stroke-linecap="round" id="path1" d="M75.0189 226.068C79.2891 226.068 82.7481 226.573 85.3959 227.583C88.059 228.594 90.0104 230.193 91.2501 232.382C92.4899 234.57 93.1097 237.448 93.1097 241.014C93.1097 243.401 92.6582 245.59 91.7552 247.58C90.8675 249.554 89.6354 251.261 88.059 252.699C86.4825 254.138 84.6459 255.255 82.5491 256.051C80.4676 256.832 78.233 257.222 75.8454 257.222C75.2332 257.222 74.598 257.207 73.9399 257.176C73.2971 257.146 72.5701 257.13 71.7589 257.13L71.7589 263.765L56.7674 263.765L56.7674 227.193C60.3335 226.841 63.6242 226.566 66.6393 226.367C69.6544 226.168 72.4476 226.068 75.0189 226.068L75.0189 226.068ZM77.4525 235.596C76.9168 235.596 76.3122 235.734 75.6388 236.009C74.9807 236.284 74.3455 236.606 73.7333 236.973C73.1364 237.325 72.639 237.639 72.241 237.915L71.6671 238.328L71.6671 246.983L74.3531 245.674C75.899 244.909 77.2305 243.968 78.3478 242.85C79.4804 241.718 80.0467 240.256 80.0467 238.465C80.0467 237.7 79.8171 237.034 79.358 236.468C78.9141 235.887 78.2789 235.596 77.4525 235.596Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(454.696 0)">
+          <g transform="translate(0 256.423)">
+           <g transform="translate(1109.86 0)">
+            <g transform="translate(0 292.487)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-454.696 0)" opacity="1">
+                   <g transform="translate(0 -256.423)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path20" d="M454.695 238.223C451.082 238.223 447.947 238.98 445.287 240.498C442.628 242.016 440.567 244.134 439.107 246.852C437.662 249.569 436.939 252.727 436.939 256.326C436.939 258.957 437.366 261.384 438.219 263.609C439.086 265.835 440.307 267.772 441.883 269.42C443.458 271.068 445.33 272.347 447.498 273.258C449.666 274.168 452.065 274.623 454.695 274.623C457.326 274.623 459.726 274.168 461.895 273.258C464.063 272.347 465.934 271.068 467.51 269.42C469.085 267.772 470.3 265.835 471.152 263.609C472.02 261.384 472.453 258.957 472.453 256.326C472.453 252.727 471.723 249.569 470.264 246.852C468.818 244.134 466.765 242.016 464.105 240.498C461.446 238.98 458.309 238.223 454.695 238.223ZM454.695 248.736C455.635 248.736 456.366 249.018 456.887 249.582C457.422 250.146 457.804 250.868 458.035 251.75C458.266 252.617 458.411 253.521 458.469 254.461C458.527 255.4 458.555 256.246 458.555 256.998C458.555 257.966 458.461 258.992 458.273 260.076C458.1 261.16 457.739 262.078 457.189 262.83C456.64 263.582 455.808 263.957 454.695 263.957C453.814 263.957 453.114 263.719 452.594 263.242C452.073 262.751 451.682 262.136 451.422 261.398C451.176 260.661 451.018 259.902 450.945 259.121C450.873 258.326 450.838 257.62 450.838 256.998C450.838 256.246 450.866 255.4 450.924 254.461C450.982 253.521 451.126 252.617 451.357 251.75C451.589 250.868 451.964 250.146 452.484 249.582C453.019 249.018 453.756 248.736 454.695 248.736L454.695 248.736Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(418.759 0)">
+          <g transform="translate(0 256.423)">
+           <g transform="translate(1037.99 0)">
+            <g transform="translate(0 292.487)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-418.759 0)" opacity="1">
+                   <g transform="translate(0 -256.423)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path18" d="M418.758 238.223C415.144 238.223 412.009 238.98 409.35 240.498C406.69 242.016 404.63 244.134 403.17 246.852C401.725 249.569 401.002 252.727 401.002 256.326C401.002 258.957 401.428 261.384 402.281 263.609C403.148 265.835 404.37 267.772 405.945 269.42C407.521 271.068 409.392 272.347 411.561 273.258C413.729 274.168 416.127 274.623 418.758 274.623C421.388 274.623 423.789 274.168 425.957 273.258C428.125 272.347 429.997 271.068 431.572 269.42C433.148 267.772 434.362 265.835 435.215 263.609C436.082 261.384 436.516 258.957 436.516 256.326C436.516 252.727 435.784 249.569 434.324 246.852C432.879 244.134 430.827 242.016 428.168 240.498C425.508 238.98 422.371 238.223 418.758 238.223ZM418.758 248.736C419.697 248.736 420.429 249.018 420.949 249.582C421.484 250.146 421.866 250.868 422.098 251.75C422.329 252.617 422.473 253.521 422.531 254.461C422.589 255.4 422.617 256.246 422.617 256.998C422.617 257.966 422.524 258.992 422.336 260.076C422.162 261.16 421.801 262.078 421.252 262.83C420.703 263.582 419.871 263.957 418.758 263.957C417.876 263.957 417.177 263.719 416.656 263.242C416.136 262.751 415.745 262.136 415.484 261.398C415.239 260.661 415.08 259.902 415.008 259.121C414.935 258.326 414.9 257.62 414.9 256.998C414.9 256.246 414.928 255.4 414.986 254.461C415.044 253.521 415.189 252.617 415.42 251.75C415.651 250.868 416.026 250.146 416.547 249.582C417.082 249.018 417.818 248.736 418.758 248.736L418.758 248.736Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(382.821 0)">
+          <g transform="translate(0 256.423)">
+           <g transform="translate(966.111 0)">
+            <g transform="translate(0 292.487)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-382.821 0)" opacity="1">
+                   <g transform="translate(0 -256.423)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path16" d="M382.82 238.223C379.207 238.223 376.072 238.98 373.412 240.498C370.753 242.016 368.692 244.134 367.232 246.852C365.787 249.569 365.064 252.727 365.064 256.326C365.064 258.957 365.491 261.384 366.344 263.609C367.211 265.835 368.432 267.772 370.008 269.42C371.583 271.068 373.455 272.347 375.623 273.258C377.791 274.168 380.19 274.623 382.82 274.623C385.451 274.623 387.851 274.168 390.02 273.258C392.188 272.347 394.059 271.068 395.635 269.42C397.21 267.772 398.425 265.835 399.277 263.609C400.145 261.384 400.578 258.957 400.578 256.326C400.578 252.727 399.847 249.569 398.387 246.852C396.941 244.134 394.89 242.016 392.23 240.498C389.571 238.98 386.434 238.223 382.82 238.223ZM382.82 248.736C383.76 248.736 384.489 249.018 385.01 249.582C385.545 250.146 385.929 250.868 386.16 251.75C386.391 252.617 386.536 253.521 386.594 254.461C386.652 255.4 386.68 256.246 386.68 256.998C386.68 257.966 386.586 258.992 386.398 260.076C386.225 261.16 385.864 262.078 385.314 262.83C384.765 263.582 383.933 263.957 382.82 263.957C381.939 263.957 381.239 263.719 380.719 263.242C380.198 262.751 379.807 262.136 379.547 261.398C379.301 260.661 379.143 259.902 379.07 259.121C378.998 258.326 378.961 257.62 378.961 256.998C378.961 256.246 378.991 255.4 379.049 254.461C379.107 253.521 379.251 252.617 379.482 251.75C379.714 250.868 380.089 250.146 380.609 249.582C381.144 249.018 381.881 248.736 382.82 248.736L382.82 248.736Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(346.833 0)">
+          <g transform="translate(0 256.043)">
+           <g transform="translate(894.135 0)">
+            <g transform="translate(0 291.728)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-346.833 0)" opacity="1">
+                   <g transform="translate(0 -256.043)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path14" d="M332.986 267.556L346.189 256.499Q347.534 255.35 348.184 254.135Q348.856 252.921 348.856 251.837Q348.856 250.558 348.011 249.734Q347.187 248.91 345.691 248.91Q343.653 248.91 340.878 250.45Q338.103 251.967 335.436 254.808L330.341 247.501Q332.162 244.466 335.197 242.428Q338.254 240.368 341.897 239.328Q345.539 238.265 349.16 238.265Q352.065 238.265 354.71 238.959Q357.377 239.653 359.436 241.062Q361.518 242.471 362.71 244.596Q363.902 246.721 363.902 249.583Q363.902 252.032 362.862 254.027Q361.843 256 360.195 257.648Q358.569 259.274 356.683 260.705Q354.797 262.114 353.106 263.436L364.119 263.436L364.119 273.821L332.986 273.821L332.986 267.556Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(317.911 0)">
+          <g transform="translate(0 255.577)">
+           <g transform="translate(836.291 0)">
+            <g transform="translate(0 290.795)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-317.911 0)" opacity="1">
+                   <g transform="translate(0 -255.577)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path13" d="M312.203 237.333L312.203 254.916L317.32 246.872L330.09 246.872L321.786 258.645L331.434 273.821L318.209 273.821L312.789 265.084Q312.702 265.236 312.572 265.453Q312.463 265.648 312.42 265.821L312.42 273.821L300.973 273.821L300.973 237.333L312.203 237.333Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(287.323 0)">
+          <g transform="translate(0 260.217)">
+           <g transform="translate(775.113 0)">
+            <g transform="translate(0 300.075)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-287.323 0)" opacity="1">
+                   <g transform="translate(0 -260.217)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path12" d="M298.77 273.106Q296.949 273.8 294.954 274.212Q292.981 274.624 290.878 274.624Q288.016 274.624 285.328 273.756Q282.64 272.889 280.515 271.198Q278.39 269.485 277.133 266.97Q275.875 264.455 275.875 261.16Q275.875 256.564 278 253.116Q280.146 249.648 283.94 247.74Q287.756 245.81 292.743 245.81Q293.632 245.81 295.301 246.005Q296.97 246.2 298.336 246.742L298.336 255.089Q298.011 254.808 297.577 254.699Q297.165 254.591 296.732 254.591Q295.626 254.591 294.412 255.263Q293.22 255.913 292.201 257.062Q291.182 258.211 290.531 259.664Q289.902 261.117 289.902 262.678Q289.902 263.957 290.293 264.585Q290.683 265.214 291.268 265.409Q291.875 265.604 292.439 265.604Q292.894 265.604 293.61 265.453Q294.347 265.279 295.561 264.629Q296.797 263.957 298.77 262.504L298.77 273.106Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(259.96 0)">
+          <g transform="translate(0 260.238)">
+           <g transform="translate(720.388 0)">
+            <g transform="translate(0 300.118)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-259.96 0)" opacity="1">
+                   <g transform="translate(0 -260.238)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path11" d="M259.775 245.854C257.68 245.854 255.699 246.201 253.834 246.895C251.984 247.574 250.352 248.548 248.936 249.82C247.519 251.078 246.405 252.588 245.596 254.352C244.786 256.115 244.383 258.075 244.383 260.229C244.383 262.411 244.809 264.39 245.662 266.168C246.529 267.931 247.693 269.449 249.152 270.721C250.627 271.978 252.282 272.948 254.117 273.627C255.953 274.292 257.839 274.623 259.775 274.623C261.857 274.623 263.836 274.292 265.715 273.627C267.608 272.962 269.293 272.007 270.768 270.764C272.242 269.521 273.405 268.017 274.258 266.254C275.111 264.491 275.537 262.511 275.537 260.314C275.537 257.323 274.836 254.749 273.434 252.596C272.046 250.428 270.16 248.766 267.775 247.609C265.391 246.439 262.724 245.854 259.775 245.854L259.775 245.854ZM263.027 254.33C263.851 254.33 264.429 254.598 264.762 255.133C265.109 255.668 265.281 256.26 265.281 256.91C265.281 257.763 265.043 258.702 264.566 259.729C264.104 260.755 263.512 261.738 262.789 262.678C262.066 263.603 261.314 264.37 260.533 264.977C259.753 265.569 259.046 265.865 258.41 265.865C257.442 265.865 256.768 265.597 256.393 265.062C256.017 264.528 255.83 263.943 255.83 263.307C255.83 262.367 256.054 261.384 256.502 260.357C256.964 259.317 257.557 258.342 258.279 257.432C259.016 256.507 259.804 255.761 260.643 255.197C261.481 254.619 262.276 254.33 263.027 254.33Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(236.922 0)">
+          <g transform="translate(0 255.577)">
+           <g transform="translate(674.312 0)">
+            <g transform="translate(0 290.795)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-236.922 0)" opacity="1">
+                   <g transform="translate(0 -255.577)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path9" d="M243.068 273.821L230.775 273.821L230.775 237.333L243.068 237.333L243.068 273.821Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(212.746 0)">
+          <g transform="translate(0 256)">
+           <g transform="translate(625.961 0)">
+            <g transform="translate(0 291.641)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0401338;0.0735786;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-212.746 0)" opacity="1">
+                   <g transform="translate(0 -256)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path8" d="M196.117 237.334L196.117 273.475C198.762 273.894 201.277 274.197 203.662 274.385C206.047 274.573 208.178 274.666 210.057 274.666C213.063 274.666 215.657 274.314 217.84 273.605C220.037 272.883 221.873 271.941 223.348 270.785C224.836 269.614 226.021 268.351 226.902 266.992C227.784 265.634 228.413 264.303 228.789 263.002C229.179 261.687 229.375 260.547 229.375 259.578C229.375 257.28 228.927 255.14 228.031 253.16C227.135 251.166 225.797 249.562 224.02 248.348C222.256 247.119 220.06 246.504 217.43 246.504C216.693 246.504 215.809 246.627 214.783 246.873C213.771 247.104 212.732 247.48 211.662 248C210.593 248.52 209.616 249.206 208.734 250.059L208.734 237.334L196.117 237.334ZM214.979 255.523C215.759 255.523 216.309 255.848 216.627 256.498C216.959 257.148 217.125 257.815 217.125 258.494C217.125 259.405 216.938 260.328 216.562 261.268C216.187 262.207 215.688 263.083 215.066 263.893C214.445 264.688 213.764 265.329 213.027 265.82C212.29 266.297 211.554 266.537 210.816 266.537L208.67 266.537L208.67 258.363C209.104 258.016 209.637 257.627 210.273 257.193C210.909 256.745 211.625 256.354 212.42 256.021C213.229 255.689 214.082 255.523 214.979 255.523Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(185.535 0)">
+          <g transform="translate(0 259.627)">
+           <g transform="translate(571.538 0)">
+            <g transform="translate(0 298.895)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0367893;0.0702341;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0367893;0.0702341;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-185.535 0)" opacity="1">
+                   <g transform="translate(0 -259.627)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path6" d="M195.172 257.041Q193.827 257.041 192.375 257.734Q190.922 258.428 189.925 259.404Q188.949 260.379 188.949 261.247L188.949 273.821L175.898 273.821L175.898 246.873L188.949 246.873L188.949 249.756Q190.055 248.087 191.681 247.089Q193.329 246.092 195.172 245.897L195.172 257.041Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(159.723 0)">
+          <g transform="translate(0 260.217)">
+           <g transform="translate(519.914 0)">
+            <g transform="translate(0 300.075)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0334448;0.0668896;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0334448;0.0668896;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-159.723 0)" opacity="1">
+                   <g transform="translate(0 -260.217)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path5" d="M162.334 245.811C160.123 245.811 157.992 246.142 155.939 246.807C153.887 247.472 152.05 248.469 150.432 249.799C148.813 251.114 147.526 252.769 146.572 254.764C145.633 256.744 145.164 259.056 145.164 261.701C145.164 263.826 145.561 265.691 146.355 267.295C147.15 268.899 148.22 270.251 149.564 271.35C150.909 272.434 152.412 273.25 154.074 273.799C155.736 274.348 157.443 274.623 159.191 274.623C162.01 274.623 164.719 274.299 167.32 273.648C169.936 272.984 172.097 271.914 173.803 270.439L172.459 263.697C171.332 264.666 170.14 265.409 168.883 265.93C167.625 266.45 166.453 266.811 165.369 267.014C164.3 267.202 163.47 267.295 162.877 267.295C162.212 267.295 161.546 267.246 160.881 267.145C160.23 267.043 159.689 266.789 159.256 266.385C158.822 265.98 158.605 265.323 158.605 264.412C158.938 264.427 159.327 264.441 159.775 264.455L160.881 264.455C163.786 264.455 166.229 263.97 168.209 263.002C170.204 262.034 171.714 260.798 172.74 259.295C173.766 257.792 174.281 256.239 174.281 254.635C174.281 253.146 173.869 251.729 173.045 250.385C172.221 249.041 170.927 247.943 169.164 247.09C167.415 246.237 165.138 245.811 162.334 245.811L162.334 245.811ZM162.031 252.684C163.216 252.684 163.809 253.318 163.809 254.59C163.809 254.677 163.802 254.765 163.787 254.852C163.773 254.924 163.766 255.003 163.766 255.09L163.354 258.406L158.605 259.469C158.822 258.24 158.988 257.135 159.104 256.152C159.219 255.155 159.48 254.353 159.885 253.746C160.289 253.125 161.005 252.77 162.031 252.684L162.031 252.684Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(125.479 0)">
+          <g transform="translate(0 260.434)">
+           <g>
+            <animateTransform calcMode="spline" type="translate" dur="4.98333s" keyTimes="0;0.0301003;0.0635452;1" attributeName="transform" values="451.426 0;451.426 0;451.426 0;451.426 0" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+            <g transform="translate(0 300.508)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0301003;0.0635452;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0301003;0.0635452;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-125.479 0)" opacity="1">
+                   <g transform="translate(0 -260.434)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path3" d="M104.499 246.872L116.641 246.872L119.567 255.848Q121.172 253.659 122.906 251.36Q124.662 249.041 126.223 246.872L127.611 246.872L133.811 255.653Q134.484 253.528 135.242 251.274Q136.023 248.997 136.695 246.872L146.56 246.872L137.41 273.995L133.811 273.995L126.05 262.764L117.746 273.995L114.147 273.995L104.499 246.872Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+         <g transform="translate(91.4678 0)">
+          <g transform="translate(0 260.238)">
+           <g transform="translate(383.404 0)">
+            <g transform="translate(0 300.118)">
+             <g transform="rotate(0)">
+              <g>
+               <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0267559;0.0602007;1" attributeName="transform" values="0 1;0 1;3 1;3 1" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+               <g>
+                <animateTransform calcMode="spline" type="scale" dur="4.98333s" keyTimes="0;0.0267559;0.0602007;1" attributeName="transform" values="1 0;1 0;1 3;1 3" repeatCount="indefinite" keySplines="0 0 1 1;0 0 1 1;0 0 1 1"/>
+                <g transform="skewX(0)">
+                 <g transform="skewY(0)">
+                  <g transform="translate(-91.4678 0)" opacity="1">
+                   <g transform="translate(0 -260.238)">
+                    <path stroke-width="8.32532" stroke="none" fill="rgba(255, 255, 255, 1)" fill-rule="evenodd" stroke-linejoin="miter" stroke-linecap="round" id="path2" d="M91.2832 245.854C89.1874 245.854 87.2063 246.201 85.3418 246.895C83.4917 247.574 81.8598 248.548 80.4434 249.82C79.0269 251.078 77.9129 252.588 77.1035 254.352C76.2941 256.115 75.8906 258.075 75.8906 260.229C75.8906 262.411 76.3172 264.39 77.1699 266.168C78.0371 267.931 79.2003 269.449 80.6602 270.721C82.1344 271.978 83.7894 272.948 85.625 273.627C87.4606 274.292 89.3464 274.623 91.2832 274.623C93.3645 274.623 95.3437 274.292 97.2227 273.627C99.1161 272.962 100.801 272.007 102.275 270.764C103.75 269.521 104.913 268.017 105.766 266.254C106.618 264.491 107.045 262.511 107.045 260.314C107.045 257.323 106.343 254.749 104.941 252.596C103.554 250.428 101.668 248.766 99.2832 247.609C96.8984 246.439 94.2318 245.854 91.2832 245.854L91.2832 245.854ZM94.5352 254.33C95.359 254.33 95.9371 254.598 96.2695 255.133C96.6164 255.668 96.7891 256.26 96.7891 256.91C96.7891 257.763 96.5512 258.702 96.0742 259.729C95.6117 260.755 95.0196 261.738 94.2969 262.678C93.5742 263.603 92.8215 264.37 92.041 264.977C91.2605 265.569 90.5539 265.865 89.918 265.865C88.9496 265.865 88.2762 265.597 87.9004 265.062C87.5246 264.528 87.3379 263.943 87.3379 263.307C87.3379 262.367 87.5617 261.384 88.0098 260.357C88.4723 259.317 89.0644 258.342 89.7871 257.432C90.5242 256.507 91.3121 255.761 92.1504 255.197C92.9887 254.619 93.7836 254.33 94.5352 254.33Z"/>
+                   </g>
+                  </g>
+                 </g>
+                </g>
+               </g>
+              </g>
+             </g>
+            </g>
+           </g>
+          </g>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g transform="translate(0 0)">
+  <g transform="translate(594.668 1012)">
+   <g transform="rotate(0)">
+    <g transform="scale(3 1)">
+     <g transform="scale(1 3)">
+      <g transform="skewX(0) skewY(0)">
+       <g transform="translate(0 0)">
+        <g font-size="72" stroke-width="10" stroke="none" font-family="Source Code Pro" fill="rgba(255, 255, 255, 1)" stroke-linejoin="round" stroke-linecap="round" text-anchor="start" id="Text">
+         <text letter-spacing="0em" word-spacing="0em">
+          <tspan x="0">Programmed By</tspan>
+         </text>
+        </g>
+        <animate calcMode="spline" dur="4.98333s" keyTimes="0;0;0.0267559;0.0735786;1" attributeName="opacity" values="0;0;0;1;1" repeatCount="indefinite" keySplines="0 0 1 1;0 0.333333 1 0.666667;0 0 1 1;0 0 1 1"/>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs/>
+</svg>
+

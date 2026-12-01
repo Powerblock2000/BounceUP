@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dtvfavvfs226u"
+path="res://.godot/imported/SYNTH CREDITS.ogg-681dac7770f0f8fbc232c5c1dcd6a512.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/credits_theme/SYNTH CREDITS.ogg"
+dest_files=["res://.godot/imported/SYNTH CREDITS.ogg-681dac7770f0f8fbc232c5c1dcd6a512.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

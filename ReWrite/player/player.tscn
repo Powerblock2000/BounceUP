@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://4hqwwmofl48x"]
+
+[ext_resource type="PackedScene" uid="uid://b4aw26kgeyd2l" path="res://addons/pbplayer/PlayerBase/3D_Base.tscn" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://bw451gg48budl" path="res://addons/pbplayer/Components/PBMovement/pb_movement.gd" id="2_rkbax"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_rkbax"]
+radius = 0.3
+
+[node name="Player" unique_id=374208359 instance=ExtResource("1_oul6g")]
+
+[node name="PBMovementComponent" type="Node" parent="Components" parent_id_path=PackedInt32Array(1532718520) index="0" unique_id=193055635 node_paths=PackedStringArray("mesh_node", "camera_node", "pivot_node")]
+script = ExtResource("2_rkbax")
+smoothly_rotate_model = false
+headbob_effect = true
+mesh_node = NodePath("../../HideFromCamera")
+camera_node = NodePath("../../Camera3D")
+pivot_node = NodePath("../../Camera3D")
+metadata/_custom_type_script = "uid://bw451gg48budl"
+
+[node name="Camera3D" type="Camera3D" parent="." index="2" unique_id=316578272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+
+[node name="HideFromCamera" type="Node3D" parent="." index="3" unique_id=996233456]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="4" unique_id=1741939788]
+shape = SubResource("CapsuleShape3D_rkbax")

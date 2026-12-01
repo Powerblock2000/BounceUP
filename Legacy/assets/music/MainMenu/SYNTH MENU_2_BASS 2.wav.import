@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dxlf4kmjthsid"
+path="res://.godot/imported/SYNTH MENU_2_BASS 2.wav-9c70f46f055ef071c27ed83736c5f627.sample"
+
+[deps]
+
+source_file="res://assets/music/MainMenu/SYNTH MENU_2_BASS 2.wav"
+dest_files=["res://.godot/imported/SYNTH MENU_2_BASS 2.wav-9c70f46f055ef071c27ed83736c5f627.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://2664jv4ko0ru"]
+
+[ext_resource type="PackedScene" uid="uid://bmps1urouqt50" path="res://reusables/loading_icon/loading_icon.tscn" id="1_oa53l"]
+
+[node name="MainMenu" type="Control" unique_id=728413895]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LoadingIcon" parent="." unique_id=1069564939 instance=ExtResource("1_oa53l")]
+layout_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="LoadingIcon" unique_id=1325511363]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

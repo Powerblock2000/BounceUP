@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bmps1urouqt50"]
+
+[ext_resource type="Script" uid="uid://vb0070u7qn18" path="res://reusables/loading_icon/loading_icon.gd" id="1_tedrm"]
+
+[node name="LoadingIcon" type="Control" unique_id=1069564939]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tedrm")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=909704458]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Control" type="Control" parent="MarginContainer" unique_id=780199502]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/Control" unique_id=1465771046]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 40.0
+grow_vertical = 0
+text = "Loading..."

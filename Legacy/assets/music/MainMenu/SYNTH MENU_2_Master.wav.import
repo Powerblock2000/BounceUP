@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://hpefc2v2ea4b"
+path="res://.godot/imported/SYNTH MENU_2_Master.wav-c8491c3c280e9228a1de50ef0a74b66d.sample"
+
+[deps]
+
+source_file="res://assets/music/MainMenu/SYNTH MENU_2_Master.wav"
+dest_files=["res://.godot/imported/SYNTH MENU_2_Master.wav-c8491c3c280e9228a1de50ef0a74b66d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

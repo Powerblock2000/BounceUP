@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemRegistry" format=3 uid="uid://clq0qsos7rew1"]
+
+[ext_resource type="Script" uid="uid://bjf2r8go6k77w" path="res://addons/masterinv/Classes/m_item.gd" id="1_7l46o"]
+[ext_resource type="Script" uid="uid://wy21f36kmms5" path="res://addons/masterinv/ItemRegistry/ItemRegistryClass.gd" id="2_ve2r4"]
+[ext_resource type="Script" uid="uid://dnmsjwlevte41" path="res://items/dash_item.gd" id="2_yomdn"]
+
+[sub_resource type="Resource" id="Resource_rldga"]
+script = ExtResource("2_yomdn")
+input = &"MV_shift"
+display_name = "Dash"
+max_stack_size = 2
+item_icon_uid_int = 2805906132506490516
+item_icon_uid = "uid://bf8g4m317pnmq"
+item_icon = "res://assets/textures/dash_icon_128x.png"
+
+[resource]
+script = ExtResource("2_ve2r4")
+items = Dictionary[int, ExtResource("1_7l46o")]({
+0: SubResource("Resource_rldga")
+})

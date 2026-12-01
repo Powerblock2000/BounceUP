@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://jnh2v35n7pbx"]
+
+[ext_resource type="Script" uid="uid://bkw3u7pc7wge" path="res://levels/item_template.gd" id="1_qedug"]
+[ext_resource type="Texture2D" uid="uid://bf8g4m317pnmq" path="res://assets/textures/dash_icon_128x.png" id="2_yrko5"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_yr573"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7nvrk"]
+albedo_color = Color(0, 0.61666656, 1, 1)
+emission_enabled = true
+emission = Color(0, 1, 0.7166667, 1)
+emission_energy_multiplier = 2.6
+
+[sub_resource type="SphereMesh" id="SphereMesh_betor"]
+material = SubResource("StandardMaterial3D_7nvrk")
+radius = 0.05
+height = 0.1
+
+[sub_resource type="Curve" id="Curve_vjtdm"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.6666667, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[node name="ItemTemplate" type="Area3D" unique_id=689522898 groups=["ItemArea3D"]]
+script = ExtResource("1_qedug")
+item_id = 0
+metadata/_custom_type_script = "uid://b43dvaxuqmdf3"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=737295382]
+shape = SubResource("SphereShape3D_yr573")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1691051358]
+pixel_size = 0.005
+billboard = 1
+no_depth_test = true
+texture = ExtResource("2_yrko5")
+
+[node name="CPUParticles3D" type="CPUParticles3D" parent="." unique_id=517711263]
+amount = 22
+lifetime = 0.5
+mesh = SubResource("SphereMesh_betor")
+emission_shape = 1
+emission_sphere_radius = 0.5
+gravity = Vector3(0, 9.8, 0)
+scale_amount_min = 0.1
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_vjtdm")

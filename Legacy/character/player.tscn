@@ -1,0 +1,531 @@
+[gd_scene format=3 uid="uid://b3pismn73ki68"]
+
+[ext_resource type="PackedScene" uid="uid://b4aw26kgeyd2l" path="res://addons/pbplayer/PlayerBase/3D_Base.tscn" id="1_2orxn"]
+[ext_resource type="Script" uid="uid://bw451gg48budl" path="res://addons/pbplayer/Components/PBMovement/pb_movement.gd" id="2_monf5"]
+[ext_resource type="Script" uid="uid://eh0m6yb73pob" path="res://addons/pbplayer/Components/PBMovement/Modifiers/modifier.gd" id="3_aw5rd"]
+[ext_resource type="Script" uid="uid://du4vc13su0m4w" path="res://character/death_logic.gd" id="3_dkowc"]
+[ext_resource type="FontFile" uid="uid://b28i17db4venp" path="res://assets/fonts/henny_penny/HennyPenny-Regular.ttf" id="3_qe16m"]
+[ext_resource type="Script" uid="uid://bseni81hgec0f" path="res://addons/pbui/Classes/pb_button.gd" id="4_dkowc"]
+[ext_resource type="Script" uid="uid://cqe7r4jif0c18" path="res://character/slide_modifier.gd" id="4_t461u"]
+[ext_resource type="Script" uid="uid://c3ymibw1n63v" path="res://character/weapon_logic.gd" id="4_tpic6"]
+[ext_resource type="Script" uid="uid://c1gvp8se8kjib" path="res://addons/pbplayer/Components/master_inv/item_component.gd" id="5_gh4hd"]
+[ext_resource type="Script" uid="uid://y31wobxjbj6u" path="res://character/ui_logic.gd" id="5_hn1kw"]
+[ext_resource type="Script" uid="uid://cjmxpwwnttea1" path="res://addons/pbui/Classes/ui_component.gd" id="5_pw6nv"]
+[ext_resource type="Script" uid="uid://ge3igu6xv4cv" path="res://character/MovementItemParser.gd" id="5_yr573"]
+[ext_resource type="Resource" uid="uid://chmsrcrua2t8t" path="res://main_menu/pre_made_components/scale_component.tres" id="6_tpic6"]
+[ext_resource type="PackedScene" uid="uid://bf4tqh02oyvs7" path="res://assets/space_gun/scene.gltf" id="8_pw6nv"]
+[ext_resource type="Script" uid="uid://bur6dvp6gnica" path="res://character/timer_label.gd" id="10_b6pse"]
+[ext_resource type="Theme" uid="uid://c4lnbqsdtij6k" path="res://main_menu/MainTheme.tres" id="11_i6sb3"]
+[ext_resource type="Script" uid="uid://mtq3tawwuipv" path="res://addons/pbui/components/scale_component.gd" id="13_a1kp2"]
+[ext_resource type="Script" uid="uid://bhupd0ududhmw" path="res://addons/pbui/Classes/signal_tigger.gd" id="14_aw5rd"]
+[ext_resource type="AudioStream" uid="uid://d0rff4wp1jg3s" path="res://assets/kenney_ui-audio/Audio/click3.ogg" id="15_t461u"]
+[ext_resource type="FontFile" uid="uid://bqb4gqff61704" path="res://assets/fonts/Geostar_Fill/GeostarFill-Regular.ttf" id="15_ynykn"]
+[ext_resource type="Script" uid="uid://cibyrjcptrxj1" path="res://addons/pbui/components/audio_play_on_hover.gd" id="16_gh4hd"]
+[ext_resource type="AudioStream" uid="uid://bspiggjjxjehg" path="res://assets/kenney_ui-audio/Audio/switch2.ogg" id="17_yr573"]
+[ext_resource type="Shader" uid="uid://b0dh6f0alag1w" path="res://main_menu/blur.gdshader" id="23_007hi"]
+
+[sub_resource type="Resource" id="Resource_t461u"]
+script = ExtResource("4_t461u")
+combine_mode = 2
+id = &"slide_m"
+metadata/_custom_type_script = "uid://cqe7r4jif0c18"
+
+[sub_resource type="Resource" id="Resource_ynykn"]
+script = ExtResource("5_yr573")
+block_lower_priorities = false
+id = &"MovementModifier"
+metadata/_custom_type_script = "uid://ge3igu6xv4cv"
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l53as"]
+radius = 0.3
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_57e5w"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vwrqk"]
+font = ExtResource("3_qe16m")
+font_size = 77
+font_color = Color(1, 0.25882354, 0.18431373, 1)
+outline_size = 11
+
+[sub_resource type="Animation" id="Animation_b6pse"]
+resource_name = "Lose"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.03333333, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Label:position:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(76, 0, 0, 0.16666667, 218.32578, 200, -0.23333335, 75.487366, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Play:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(428.5, 0, 0, 0.16666667, -20, 308.5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_i6sb3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Label:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(415.5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Label:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(255, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Play:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(308.5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hn1kw"]
+_data = {
+&"Lose": SubResource("Animation_b6pse"),
+&"RESET": SubResource("Animation_i6sb3")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_08mmt"]
+font = ExtResource("15_ynykn")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2cb3l"]
+shader = ExtResource("23_007hi")
+shader_parameter/blur_lod = 2.5
+
+[sub_resource type="Resource" id="Resource_2tvps"]
+script = ExtResource("14_aw5rd")
+signal_name = &"mouse_entered"
+metadata/_custom_type_script = "uid://bhupd0ududhmw"
+
+[sub_resource type="Resource" id="Resource_007hi"]
+script = ExtResource("14_aw5rd")
+signal_name = &"mouse_exited"
+metadata/_custom_type_script = "uid://bhupd0ududhmw"
+
+[sub_resource type="Resource" id="Resource_u2y57"]
+script = ExtResource("13_a1kp2")
+tween_process_mode = 2
+signal_tiggers = Array[ExtResource("14_aw5rd")]([SubResource("Resource_2tvps"), SubResource("Resource_007hi")])
+metadata/_custom_type_script = "uid://mtq3tawwuipv"
+
+[sub_resource type="Resource" id="Resource_bws42"]
+script = ExtResource("14_aw5rd")
+signal_name = &"mouse_entered"
+metadata/_custom_type_script = "uid://bhupd0ududhmw"
+
+[sub_resource type="Resource" id="Resource_tr32s"]
+script = ExtResource("16_gh4hd")
+audio_file = ExtResource("15_t461u")
+volume = -20.0
+signal_tiggers = Array[ExtResource("14_aw5rd")]([SubResource("Resource_bws42")])
+metadata/_custom_type_script = "uid://cibyrjcptrxj1"
+
+[sub_resource type="Resource" id="Resource_78uhr"]
+script = ExtResource("14_aw5rd")
+signal_name = &"pressed"
+metadata/_custom_type_script = "uid://bhupd0ududhmw"
+
+[sub_resource type="Resource" id="Resource_fn6jh"]
+script = ExtResource("16_gh4hd")
+audio_file = ExtResource("17_yr573")
+volume = -20.0
+signal_tiggers = Array[ExtResource("14_aw5rd")]([SubResource("Resource_78uhr")])
+metadata/_custom_type_script = "uid://cibyrjcptrxj1"
+
+[sub_resource type="Shader" id="Shader_a1kp2"]
+code = "shader_type canvas_item;
+
+group_uniforms arrows;
+/** Arrow amount in the circle */
+uniform float arrows_amount: hint_range(1.0, 16.0, 1.0) = 1.0;
+/** Screw of the arrow */
+uniform float screw_facor: hint_range(-8.0, 8.0, 1e-3) = 0.0;
+/** Revolutions per second */
+uniform float rotation_frequency: hint_range(-32.0, 32.0, 1e-3) = 1.0;
+/** Half angular width of the arrow, in radians */
+uniform float angle_half_width: hint_range(0.0, 3.142, 1e-3) = 0.24;
+/** Angular edge smoothing, in radians */
+uniform float angle_softness: hint_range(0.0, 6.284, 1e-3) = 0.02;
+
+group_uniforms borders;
+/** Inner radius of the visible ring, normalized [0–1] */
+uniform float inner_radius: hint_range(0.0, 1.0, 1e-3) = 0.2;
+/** Outer radius of the visible ring, normalized [0–1] */
+uniform float outer_radius: hint_range(0.0, 1.0, 1e-3) = 0.9;
+/** Radial edge smoothing amount */
+uniform float radius_softness: hint_range(0.0, 1.0, 1e-3) = 0.02;
+
+/** Background color of the ring */
+uniform vec4 base_color : source_color = vec4(0.2, 0.6, 0.7, 1.0);
+/** Color of the rotating arrow */
+uniform vec4 line_color : source_color = vec4(1.0, 1.0, 1.0, 1.0);
+
+void fragment() {
+	vec2 uv = UV * 2.0 - 1.0;
+	float r2 = dot(uv, uv);
+	
+	if (r2 > 1.0) {
+		discard;
+	}
+	
+	float r = sqrt(r2);
+	float angle = atan(uv.y, uv.x) * arrows_amount;
+	float target = PI - mod(TIME * TAU * rotation_frequency * arrows_amount, TAU);
+	
+	float screw = r * screw_facor;
+	float d = abs(mod(angle - target + screw * PI, TAU) - PI);
+	
+	float angular =
+		1.0 - smoothstep(
+			arrows_amount * angle_half_width,
+			arrows_amount * angle_half_width + angle_softness * arrows_amount,
+			d
+		);
+
+	float radial =
+		smoothstep(inner_radius, inner_radius + radius_softness, r) *
+		(1.0 - smoothstep(outer_radius, outer_radius + radius_softness, r));
+	
+	float mask = angular * radial;
+	
+	COLOR = mix(base_color, line_color, mask);
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_a1kp2"]
+shader = SubResource("Shader_a1kp2")
+shader_parameter/arrows_amount = 2.0
+shader_parameter/screw_facor = 0.0
+shader_parameter/rotation_frequency = 1.0
+shader_parameter/angle_half_width = 0.6410000304475
+shader_parameter/angle_softness = 0.02
+shader_parameter/inner_radius = 0.70000003325
+shader_parameter/outer_radius = 0.9
+shader_parameter/radius_softness = 0.02
+shader_parameter/base_color = Color(1, 1, 1, 0)
+shader_parameter/line_color = Color(1, 1, 1, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_yr573"]
+radius = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k0iki"]
+shader = ExtResource("23_007hi")
+shader_parameter/blur_lod = 2.5
+
+[node name="Player3D" unique_id=374208359 instance=ExtResource("1_2orxn")]
+
+[node name="PBMovementComponent" type="Node" parent="Components" parent_id_path=PackedInt32Array(1532718520) index="0" unique_id=857443406 node_paths=PackedStringArray("mesh_node", "camera_node", "pivot_node")]
+script = ExtResource("2_monf5")
+smoothly_rotate_model = false
+headbob_effect = true
+mesh_node = NodePath("../../Node3D")
+camera_node = NodePath("../../Camera3D")
+pivot_node = NodePath("../../Camera3D")
+modifiers = Array[ExtResource("3_aw5rd")]([SubResource("Resource_t461u"), SubResource("Resource_ynykn")])
+audio_file_base = "res://assets/kenney_impact-sounds/Audio/footstep_grass_00%s.ogg"
+metadata/_custom_type_script = "uid://bw451gg48budl"
+
+[node name="ItemComponent" type="Node" parent="Components" parent_id_path=PackedInt32Array(1532718520) index="1" unique_id=1659409237 node_paths=PackedStringArray("pickup_area", "pb_movement")]
+script = ExtResource("5_gh4hd")
+inventory_slots = 1
+pickup_area = NodePath("../../ItemArea")
+pb_movement = NodePath("../PBMovementComponent")
+item_parser_id = &"MovementModifier"
+metadata/_custom_type_script = "uid://c1gvp8se8kjib"
+
+[node name="DeathLogic" type="Node" parent="Logic" parent_id_path=PackedInt32Array(1578073110) index="0" unique_id=701579724]
+script = ExtResource("3_dkowc")
+
+[node name="WeaponLogic" type="Node" parent="Logic" parent_id_path=PackedInt32Array(1578073110) index="1" unique_id=657249709]
+script = ExtResource("4_tpic6")
+
+[node name="UiLogic" type="Node" parent="Logic" parent_id_path=PackedInt32Array(1578073110) index="2" unique_id=1159360867]
+process_mode = 3
+script = ExtResource("5_hn1kw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="2" unique_id=690035511]
+shape = SubResource("CapsuleShape3D_l53as")
+
+[node name="Camera3D" type="Camera3D" parent="." index="3" unique_id=540186275]
+fov = 100.0
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" index="0" unique_id=1430034936]
+target_position = Vector3(0, 0, -100)
+
+[node name="Node3D" type="Node3D" parent="." index="4" unique_id=806619862]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D" index="0" unique_id=1926269445]
+visible = false
+mesh = SubResource("CapsuleMesh_57e5w")
+
+[node name="Lose" type="Control" parent="." index="5" unique_id=1464088661]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Lose" index="0" unique_id=176485100]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="Lose" index="1" unique_id=960330786]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.5
+offset_top = -69.0
+offset_right = 160.5
+offset_bottom = 69.00018
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+text = "You Lose"
+label_settings = SubResource("LabelSettings_vwrqk")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Lose" index="2" unique_id=102370081]
+libraries/ = SubResource("AnimationLibrary_hn1kw")
+
+[node name="Play" type="Button" parent="Lose" index="3" unique_id=656741257]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -15.5
+offset_right = 25.0
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+offset_transform_enabled = true
+text = "Retry"
+script = ExtResource("4_dkowc")
+ui_components = Array[ExtResource("5_pw6nv")]([ExtResource("6_tpic6")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
+[node name="Hands" type="Node3D" parent="." index="6" unique_id=1659977751]
+
+[node name="SpaceGun" parent="Hands" index="0" unique_id=1659413276 instance=ExtResource("8_pw6nv")]
+unique_name_in_owner = true
+transform = Transform3D(-0.10352762, 0, -0.38637033, 0, 0.4, 0, 0.38637033, 0, -0.10352762, 0.2086061, -0.100737214, -0.19261068)
+visible = false
+
+[node name="Time" type="Control" parent="." index="7" unique_id=1530840268]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="Time" index="0" unique_id=626840500]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Your time: "
+label_settings = SubResource("LabelSettings_08mmt")
+script = ExtResource("10_b6pse")
+
+[node name="InGameUi" type="CenterContainer" parent="." index="8" unique_id=264480696]
+process_mode = 3
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("11_i6sb3")
+
+[node name="PanelContainer" type="PanelContainer" parent="InGameUi" index="0" unique_id=908712764]
+process_mode = 3
+material = SubResource("ShaderMaterial_2cb3l")
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InGameUi/PanelContainer" index="0" unique_id=1262696488]
+process_mode = 3
+custom_minimum_size = Vector2(400, 1000)
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Resume" type="Button" parent="InGameUi/PanelContainer/VBoxContainer" index="0" unique_id=1316928455]
+process_mode = 3
+layout_mode = 2
+offset_transform_enabled = true
+text = "Resume"
+script = ExtResource("4_dkowc")
+ui_components = Array[ExtResource("5_pw6nv")]([SubResource("Resource_u2y57"), SubResource("Resource_tr32s"), SubResource("Resource_fn6jh")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
+[node name="Reset" type="Button" parent="InGameUi/PanelContainer/VBoxContainer" index="1" unique_id=1452642342]
+process_mode = 3
+layout_mode = 2
+offset_transform_enabled = true
+text = "Reset"
+script = ExtResource("4_dkowc")
+ui_components = Array[ExtResource("5_pw6nv")]([SubResource("Resource_u2y57"), SubResource("Resource_tr32s"), SubResource("Resource_fn6jh")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
+[node name="MainMenu" type="Button" parent="InGameUi/PanelContainer/VBoxContainer" index="2" unique_id=60995223]
+process_mode = 3
+layout_mode = 2
+offset_transform_enabled = true
+text = "Back to Main Menu"
+script = ExtResource("4_dkowc")
+ui_components = Array[ExtResource("5_pw6nv")]([SubResource("Resource_u2y57"), SubResource("Resource_tr32s"), SubResource("Resource_fn6jh")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
+[node name="loading" type="ColorRect" parent="InGameUi" index="1" unique_id=1798764679]
+visible = false
+custom_minimum_size = Vector2(434, 1004)
+layout_mode = 2
+color = Color(0, 0, 0, 0.25882354)
+
+[node name="ColorRect" type="ColorRect" parent="InGameUi/loading" index="0" unique_id=57983172]
+material = SubResource("ShaderMaterial_a1kp2")
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 0
+offset_left = 177.0
+offset_top = 462.0
+offset_right = 257.0
+offset_bottom = 542.0
+
+[node name="ItemArea" type="Area3D" parent="." index="9" unique_id=1635678881]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ItemArea" index="0" unique_id=854690484]
+shape = SubResource("SphereShape3D_yr573")
+
+[node name="MarginContainer" type="MarginContainer" parent="." index="10" unique_id=772866766]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Control" type="Control" parent="MarginContainer" index="0" unique_id=988076284]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/Control" index="0" unique_id=1447750678]
+material = SubResource("ShaderMaterial_k0iki")
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Control/PanelContainer" index="0" unique_id=1130713683]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 7
+theme_override_constants/margin_bottom = 7
+
+[node name="ItemsDisplay" type="VBoxContainer" parent="MarginContainer/Control/PanelContainer/MarginContainer" index="0" unique_id=1068118018]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 3
+
+[connection signal="pressed" from="InGameUi/PanelContainer/VBoxContainer/Resume" to="Logic/UiLogic" method="_on_resume_pressed"]
+[connection signal="pressed" from="InGameUi/PanelContainer/VBoxContainer/Reset" to="Logic/UiLogic" method="_on_reset_pressed"]
+[connection signal="pressed" from="InGameUi/PanelContainer/VBoxContainer/MainMenu" to="Logic/UiLogic" method="_on_main_menu_pressed"]

@@ -1,0 +1,206 @@
+[gd_scene format=3 uid="uid://25qsspim2y30"]
+
+[ext_resource type="Script" uid="uid://bkvhqjjpew1y0" path="res://branding/powerblock_logo.gd" id="1_fqy0f"]
+[ext_resource type="Texture2D" uid="uid://bpvo0c2sgt88u" path="res://branding/powerblockAnim/Powerblock_anim_frames_00001.png" id="2_ai7eh"]
+[ext_resource type="Texture2D" uid="uid://xr833cnx4216" path="res://branding/powerblockAnim/Powerblock_anim_frames_00002.png" id="3_srxmg"]
+[ext_resource type="Texture2D" uid="uid://wwgl4538vnce" path="res://branding/powerblockAnim/Powerblock_anim_frames_00003.png" id="4_582bt"]
+[ext_resource type="Texture2D" uid="uid://10iufow8nage" path="res://branding/powerblockAnim/Powerblock_anim_frames_00004.png" id="5_gx5tn"]
+[ext_resource type="Texture2D" uid="uid://cxpxu4jwop68y" path="res://branding/powerblockAnim/Powerblock_anim_frames_00005.png" id="6_q11yt"]
+[ext_resource type="Texture2D" uid="uid://gh423ilpjwd8" path="res://branding/powerblockAnim/Powerblock_anim_frames_00006.png" id="7_nsdn1"]
+[ext_resource type="Texture2D" uid="uid://cgn6mygvfqos" path="res://branding/powerblockAnim/Powerblock_anim_frames_00007.png" id="8_4pe2u"]
+[ext_resource type="Texture2D" uid="uid://bbmlbl7urogex" path="res://branding/powerblockAnim/Powerblock_anim_frames_00008.png" id="9_sax0c"]
+[ext_resource type="Texture2D" uid="uid://cqv3bnmaf7lha" path="res://branding/powerblockAnim/Powerblock_anim_frames_00009.png" id="10_m0jkb"]
+[ext_resource type="Texture2D" uid="uid://bkrlq4e46sldj" path="res://branding/powerblockAnim/Powerblock_anim_frames_00010.png" id="11_k4aqr"]
+[ext_resource type="Texture2D" uid="uid://b2yvlrtng5aq4" path="res://branding/powerblockAnim/Powerblock_anim_frames_00011.png" id="12_dtgrq"]
+[ext_resource type="Texture2D" uid="uid://dbi2bo0d8p4rt" path="res://branding/powerblockAnim/Powerblock_anim_frames_00012.png" id="13_q12ru"]
+[ext_resource type="Texture2D" uid="uid://ckt6tnngnw35o" path="res://branding/powerblockAnim/Powerblock_anim_frames_00013.png" id="14_72qxt"]
+[ext_resource type="Texture2D" uid="uid://cwo7hd5pjml27" path="res://branding/powerblockAnim/Powerblock_anim_frames_00014.png" id="15_wpve1"]
+[ext_resource type="Texture2D" uid="uid://bef8vc8k2f7f3" path="res://branding/powerblockAnim/Powerblock_anim_frames_00015.png" id="16_ea8do"]
+[ext_resource type="Texture2D" uid="uid://byjekll4jfa5h" path="res://branding/powerblockAnim/Powerblock_anim_frames_00016.png" id="17_rx8qa"]
+[ext_resource type="Texture2D" uid="uid://dbp0ta4kri3yo" path="res://branding/powerblockAnim/Powerblock_anim_frames_00017.png" id="18_f5cli"]
+[ext_resource type="Texture2D" uid="uid://b1lvst25oc6qe" path="res://branding/powerblockAnim/Powerblock_anim_frames_00018.png" id="19_c7bht"]
+[ext_resource type="Texture2D" uid="uid://dvn74ryibvbt6" path="res://branding/powerblockAnim/Powerblock_anim_frames_00019.png" id="20_arnas"]
+[ext_resource type="Texture2D" uid="uid://bvjjvyis3e6hp" path="res://branding/powerblockAnim/Powerblock_anim_frames_00020.png" id="21_a03gw"]
+[ext_resource type="Texture2D" uid="uid://diyv7j3pa4dra" path="res://branding/powerblockAnim/Powerblock_anim_frames_00021.png" id="22_8onq7"]
+[ext_resource type="Texture2D" uid="uid://c65pghvdbo6un" path="res://branding/powerblockAnim/Powerblock_anim_frames_00022.png" id="23_86jy7"]
+[ext_resource type="Texture2D" uid="uid://7m7p73dfufc3" path="res://branding/powerblockAnim/Powerblock_anim_frames_00023.png" id="24_taaud"]
+[ext_resource type="Texture2D" uid="uid://b4pi2pjadnmcn" path="res://branding/powerblockAnim/Powerblock_anim_frames_00024.png" id="25_ln41s"]
+[ext_resource type="Texture2D" uid="uid://ds30edkdxrvxs" path="res://branding/powerblockAnim/Powerblock_anim_frames_00025.png" id="26_rrdhg"]
+[ext_resource type="Texture2D" uid="uid://6u7wlcelnc60" path="res://branding/powerblockAnim/Powerblock_anim_frames_00026.png" id="27_x58h0"]
+[ext_resource type="Texture2D" uid="uid://bd5emi30xxmrh" path="res://branding/powerblockAnim/Powerblock_anim_frames_00027.png" id="28_pn5wc"]
+[ext_resource type="Texture2D" uid="uid://b8ojm5dv0ramq" path="res://branding/powerblockAnim/Powerblock_anim_frames_00028.png" id="29_2rstg"]
+[ext_resource type="Texture2D" uid="uid://y88kmpakunvg" path="res://branding/powerblockAnim/Powerblock_anim_frames_00029.png" id="30_nv7u2"]
+[ext_resource type="Texture2D" uid="uid://bt6sumvvlu7oh" path="res://branding/powerblockAnim/Powerblock_anim_frames_00030.png" id="31_bxdwo"]
+[ext_resource type="Texture2D" uid="uid://di1ux2i0ljlr7" path="res://branding/powerblockAnim/Powerblock_anim_frames_00031.png" id="32_p5ytb"]
+[ext_resource type="Texture2D" uid="uid://cdj4y47xvd1j1" path="res://branding/powerblockAnim/Powerblock_anim_frames_00032.png" id="33_cyl0h"]
+[ext_resource type="Texture2D" uid="uid://cuaghvhvrf8pk" path="res://branding/powerblockAnim/Powerblock_anim_frames_00033.png" id="34_sfimd"]
+[ext_resource type="Texture2D" uid="uid://b1qpeu1bhm7qt" path="res://branding/powerblockAnim/Powerblock_anim_frames_00034.png" id="35_8eeox"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0637k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ai7eh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_srxmg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_582bt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gx5tn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_q11yt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nsdn1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4pe2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_sax0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_m0jkb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_k4aqr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_dtgrq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_q12ru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_72qxt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_wpve1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ea8do")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_rx8qa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_f5cli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_c7bht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_arnas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_a03gw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_8onq7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_86jy7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_taaud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ln41s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_rrdhg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_x58h0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_pn5wc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_2rstg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_nv7u2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_bxdwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_p5ytb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_cyl0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_sfimd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_8eeox")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 30.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_swui3"]
+font_size = 34
+
+[node name="PowerblockLogo" type="Control" unique_id=1108953467]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fqy0f")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1889961907]
+position = Vector2(576, 324)
+scale = Vector2(0.29999998, 0.30000004)
+sprite_frames = SubResource("SpriteFrames_0637k")
+
+[node name="Credits" type="Control" parent="." unique_id=378569501]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Micah" type="Label" parent="Credits" unique_id=666887882]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 358.5
+offset_top = 304.0
+offset_right = 753.5
+offset_bottom = 351.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Music by: Micah Bentley"
+label_settings = SubResource("LabelSettings_swui3")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Andy" type="Label" parent="Credits" unique_id=2049470548]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 357.5
+offset_top = 257.0
+offset_right = 754.5
+offset_bottom = 304.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Programmed with: Andy"
+label_settings = SubResource("LabelSettings_swui3")
+horizontal_alignment = 1
+vertical_alignment = 1

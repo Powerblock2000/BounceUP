@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://bgvncunttjyea"]
+
+[ext_resource type="Script" uid="uid://wi64cmk75gyd" path="res://character/item_display_inv.gd" id="1_feqi6"]
+[ext_resource type="Texture2D" uid="uid://qjj00nxdr7mc" path="res://assets/textures/empty_slot_152x.png" id="2_7adwd"]
+[ext_resource type="FontFile" uid="uid://clt52cvs2vum2" path="res://assets/fonts/Rammetto_One/RammettoOne-Regular.ttf" id="3_lnr2q"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7adwd"]
+font = ExtResource("3_lnr2q")
+
+[node name="ItemDisplayInv" type="PanelContainer" unique_id=903349911]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(86, 36)
+custom_maximum_size = Vector2(-1, 36)
+size_flags_horizontal = 17
+mouse_filter = 2
+script = ExtResource("1_feqi6")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=204754007]
+layout_mode = 2
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 2
+theme_override_constants/margin_bottom = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1125904592]
+layout_mode = 2
+
+[node name="ItemIcon" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=1275851264]
+layout_mode = 2
+texture = ExtResource("2_7adwd")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="ItemCount" type="Label" parent="MarginContainer/HBoxContainer/ItemIcon" unique_id=2121996350]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -16.0
+offset_right = 6.0
+offset_bottom = 12.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "1"
+label_settings = SubResource("LabelSettings_7adwd")
+
+[node name="ItemName" type="Label" parent="MarginContainer/HBoxContainer" unique_id=551174675]
+layout_mode = 2
+text = "Empty"

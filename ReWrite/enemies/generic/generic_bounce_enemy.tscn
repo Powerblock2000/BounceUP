@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dwglptifncyhj"]
+
+[ext_resource type="Script" uid="uid://btuylwxlgc0lu" path="res://enemies/base/bounce_enemy.gd" id="1_e0t5c"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_f2n0w"]
+radius = 0.7
+
+[sub_resource type="SphereMesh" id="SphereMesh_gwxyu"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7hx4q"]
+
+[node name="GenericBounceEnemy" type="CharacterBody3D" unique_id=9866836 node_paths=PackedStringArray("affect_area", "mesh_node")]
+script = ExtResource("1_e0t5c")
+affect_area = NodePath("Area3D")
+mesh_node = NodePath("MeshInstance3D")
+metadata/_custom_type_script = "uid://btuylwxlgc0lu"
+
+[node name="Area3D" type="Area3D" parent="." unique_id=185713478]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1923340518]
+shape = SubResource("SphereShape3D_f2n0w")
+debug_color = Color(1, 0.6, 0.69803923, 0.41960785)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2085017505]
+mesh = SubResource("SphereMesh_gwxyu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1914579098]
+shape = SubResource("SphereShape3D_7hx4q")

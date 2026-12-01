@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c20plr3ool24a"
+path="res://.godot/imported/SYNTH MENU_2_ARP 1.wav-06e7e8b2de26e8e66a4e5415dacfdb98.sample"
+
+[deps]
+
+source_file="res://assets/music/MainMenu/SYNTH MENU_2_ARP 1.wav"
+dest_files=["res://.godot/imported/SYNTH MENU_2_ARP 1.wav-06e7e8b2de26e8e66a4e5415dacfdb98.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

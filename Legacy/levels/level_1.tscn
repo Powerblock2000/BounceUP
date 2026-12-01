@@ -1,0 +1,193 @@
+[gd_scene format=3 uid="uid://dc8o2doxvlu08"]
+
+[ext_resource type="Script" uid="uid://bacf3vnip7knq" path="res://levels/level_manager.gd" id="1_3sk1a"]
+[ext_resource type="Texture2D" uid="uid://dryucu2fyoqmf" path="res://assets/proto_textures/PNG/Dark/texture_04.png" id="1_l53as"]
+[ext_resource type="PackedScene" uid="uid://b3pismn73ki68" path="res://character/player.tscn" id="1_vn7o3"]
+[ext_resource type="Texture2D" uid="uid://ci3qv0ci7sanc" path="res://assets/skyboxes/Skyboxes/skybox-space-galaxy.png" id="2_jirdo"]
+[ext_resource type="PackedScene" uid="uid://w8d0yxkpyuq" path="res://enemy/pet_enemy.tscn" id="4_n46q3"]
+[ext_resource type="Texture2D" uid="uid://f6p3vvpd7w4l" path="res://assets/proto_textures/PNG/Orange/texture_04.png" id="6_btoec"]
+[ext_resource type="Texture2D" uid="uid://brlm0dtwl8t75" path="res://assets/proto_textures/PNG/Red/texture_04.png" id="7_gwceb"]
+[ext_resource type="Texture2D" uid="uid://mb8ikit1c6hq" path="res://assets/proto_textures/PNG/Green/texture_04.png" id="9_3sk1a"]
+[ext_resource type="PackedScene" uid="uid://jnh2v35n7pbx" path="res://levels/item_template.tscn" id="9_08mmt"]
+[ext_resource type="FontFile" uid="uid://clt52cvs2vum2" path="res://assets/fonts/Rammetto_One/RammettoOne-Regular.ttf" id="10_08mmt"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bt44k"]
+panorama = ExtResource("2_jirdo")
+energy_multiplier = 1.5
+
+[sub_resource type="Sky" id="Sky_x2m0a"]
+sky_material = SubResource("PanoramaSkyMaterial_bt44k")
+
+[sub_resource type="Environment" id="Environment_kx6l7"]
+background_mode = 2
+sky = SubResource("Sky_x2m0a")
+tonemap_mode = 4
+ssr_enabled = true
+ssao_enabled = true
+ssil_enabled = true
+glow_enabled = true
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.02
+volumetric_fog_albedo = Color(0.55455405, 0.55455387, 0.5545543, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a1kp2"]
+albedo_texture = ExtResource("1_l53as")
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gwceb"]
+size = Vector3(20, 2, 10)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_08mmt"]
+albedo_texture = ExtResource("1_l53as")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l53as"]
+albedo_texture = ExtResource("9_3sk1a")
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n46q3"]
+albedo_texture = ExtResource("6_btoec")
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_btoec"]
+size = Vector3(21.2, 2, 7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_btoec"]
+albedo_texture = ExtResource("7_gwceb")
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l53as"]
+size = Vector3(5, 1, 5)
+
+[node name="Level_1" type="Node3D" unique_id=1901307256 node_paths=PackedStringArray("finish_area", "player_node", "finish_time_label_3d")]
+script = ExtResource("1_3sk1a")
+finish_area = NodePath("CSGCombiner3D/CSGBox3D3/Area3D")
+player_node = NodePath("Player3D")
+finish_time_label_3d = NodePath("CSGCombiner3D/CSGBox3D3/Label3D")
+
+[node name="Player3D" parent="." unique_id=374208359 instance=ExtResource("1_vn7o3")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 1.0755299, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2070011484]
+environment = SubResource("Environment_kx6l7")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1965133395]
+transform = Transform3D(1, 0, 0, 0, 0.99137306, 0.1310703, 0, -0.1310703, 0.99137306, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=981007862]
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1807952364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09731245, -4.9589224, -0.054528832)
+use_collision = true
+size = Vector3(20, 10, 10)
+material = SubResource("StandardMaterial3D_a1kp2")
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D" unique_id=463671769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.5, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D/Area3D" unique_id=1127835382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_gwceb")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1337168730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, -2, 0)
+material_override = SubResource("StandardMaterial3D_08mmt")
+radius = 3.0
+height = 10.0
+sides = 48
+material = SubResource("StandardMaterial3D_l53as")
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1897251941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37, -1, 0)
+material_override = SubResource("StandardMaterial3D_08mmt")
+radius = 3.0
+height = 10.0
+sides = 48
+material = SubResource("StandardMaterial3D_l53as")
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1213693376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47, 0, 0)
+material_override = SubResource("StandardMaterial3D_08mmt")
+radius = 3.0
+height = 10.0
+sides = 48
+material = SubResource("StandardMaterial3D_l53as")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=288603468]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -60.75, 5.833284, 6.9)
+size = Vector3(21.1, 0.3, 7)
+material = SubResource("StandardMaterial3D_n46q3")
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D2" unique_id=746985452]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D2/Area3D" unique_id=1358760231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1999998, 0)
+shape = SubResource("BoxShape3D_btoec")
+
+[node name="PetEnemy" parent="CSGCombiner3D/CSGBox3D2" unique_id=1126080288 node_paths=PackedStringArray("player_node", "follow_area") groups=["TestingEnemies"] instance=ExtResource("4_n46q3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34201813, 0.9000006, -0.16906929)
+player_node = NodePath("../../../Player3D")
+follow_area = NodePath("../Area3D")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1209395320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81.149994, 3.433284, 19.699999)
+size = Vector3(5, 5, 5)
+material = SubResource("StandardMaterial3D_btoec")
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D3" unique_id=962918283]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D3/Area3D" unique_id=195800171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9999998, 0)
+shape = SubResource("BoxShape3D_l53as")
+
+[node name="Label3D" type="Label3D" parent="CSGCombiner3D/CSGBox3D3" unique_id=1047884640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4478836, 5.062565, 2.8771553)
+billboard = 2
+text = "GOAL!"
+font = ExtResource("10_08mmt")
+font_size = 284
+outline_size = 127
+line_spacing = -150.0
+
+[node name="DashItem" parent="." unique_id=689522898 instance=ExtResource("9_08mmt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.200001, 0.5, -0.20000005)
+load_on_ready = true
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1798095181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.074871, 1.3000001, 2.006218)
+billboard = 2
+text = "Grab the Item!"
+font = ExtResource("10_08mmt")
+font_size = 52
+outline_size = 38
+
+[node name="Label3D2" type="Label3D" parent="." unique_id=331067950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.946049, 1.3000001, 1.5400512)
+billboard = 2
+text = "Press Shift to DASH!"
+font = ExtResource("10_08mmt")
+font_size = 52
+outline_size = 38
+
+[node name="Label3D3" type="Label3D" parent="." unique_id=481688398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.3071, 6.7809997, 5.901045)
+billboard = 2
+text = "Press CTL to slide 
+and gain speed!"
+font = ExtResource("10_08mmt")
+font_size = 52
+outline_size = 38
+
+[node name="Label3D4" type="Label3D" parent="." unique_id=1148398126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.941933, 6.7809997, 2.2751985)
+billboard = 2
+text = "Bouce on the animal to
+get to the red goal!"
+font = ExtResource("10_08mmt")
+font_size = 52
+outline_size = 38

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://6g4aywcbfbfd"]
+
+[ext_resource type="Script" uid="uid://btuylwxlgc0lu" path="res://enemies/base/bounce_enemy.gd" id="1_2ibqo"]
+
+[node name="BounceEnemy" type="CharacterBody3D" unique_id=302582411]
+script = ExtResource("1_2ibqo")
