@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://mb8ikit1c6hq" path="res://assets/proto_textures/PNG/Green/texture_04.png" id="9_3sk1a"]
 [ext_resource type="PackedScene" uid="uid://jnh2v35n7pbx" path="res://levels/item_template.tscn" id="9_08mmt"]
 [ext_resource type="FontFile" uid="uid://clt52cvs2vum2" path="res://assets/fonts/Rammetto_One/RammettoOne-Regular.ttf" id="10_08mmt"]
+[ext_resource type="AudioStream" uid="uid://drvxsgxafk71h" path="res://assets/music/new jazzgggggg.mp3" id="11_5ot28"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bt44k"]
 panorama = ExtResource("2_jirdo")
@@ -62,11 +63,13 @@ uv1_world_triplanar = true
 [sub_resource type="BoxShape3D" id="BoxShape3D_l53as"]
 size = Vector3(5, 1, 5)
 
-[node name="Level_1" type="Node3D" unique_id=1901307256 node_paths=PackedStringArray("finish_area", "player_node", "finish_time_label_3d")]
+[node name="Level_1" type="Node3D" unique_id=1901307256 node_paths=PackedStringArray("finish_area", "player_node", "finish_time_label_3d", "audio_stream_player")]
 script = ExtResource("1_3sk1a")
 finish_area = NodePath("CSGCombiner3D/CSGBox3D3/Area3D")
 player_node = NodePath("Player3D")
 finish_time_label_3d = NodePath("CSGCombiner3D/CSGBox3D3/Label3D")
+next_level = 2
+audio_stream_player = NodePath("AudioStreamPlayer")
 
 [node name="Player3D" parent="." unique_id=374208359 instance=ExtResource("1_vn7o3")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 1.0755299, 0)
@@ -191,3 +194,7 @@ get to the red goal!"
 font = ExtResource("10_08mmt")
 font_size = 52
 outline_size = 38
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1177096031]
+stream = ExtResource("11_5ot28")
+volume_db = -20.0

@@ -6,6 +6,8 @@ extends Node3D
 @export var death_y_min : float = -20
 @export var death_y_max : float = 100
 @export var finish_time_label_3d : Label3D
+@export_range(1, 3) var next_level : int
+@export var audio_stream_player : AudioStreamPlayer
 
 var player_timer_label : Label
 
@@ -23,6 +25,7 @@ func set_up() -> void:
 	player_node.get_logic().get_children().any(set_player_timer)
 	
 	finish_area.body_entered.connect(_body_entered_finish_area)
+	audio_stream_player.play()
 
 func set_player_timer(node : Variant) -> void:
 	if node is Node and "timer_l" in (node as Node):
@@ -34,6 +37,8 @@ func _level_complete() -> void:
 		_finished = true
 		print("finished level with time %s" % PBFuncs.format_time(player_timer_label.time_elapsed))
 		finish_time_label_3d.text = "Time:\n%s" % PBFuncs.format_time(player_timer_label.time_elapsed)
+		await get_tree().create_timer(5).timeout
+		IntersceneSaveManager.chnage_to_next_level(next_level)
 
 func _ready() -> void:
 	set_up.call_deferred()

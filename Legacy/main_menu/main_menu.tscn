@@ -12,11 +12,41 @@
 [ext_resource type="Resource" uid="uid://dmi4dck4ed4vb" path="res://main_menu/pre_made_components/sound_mouse_pressed.tres" id="7_ia84y"]
 [ext_resource type="Script" uid="uid://4bfoxxjq84ty" path="res://main_menu/loading_status.gd" id="9_6at21"]
 [ext_resource type="AudioStream" uid="uid://cjp2non0mha0n" path="res://assets/music/MainMenu/MainMenuSynth.tres" id="10_qvn4f"]
-[ext_resource type="PackedScene" uid="uid://25qsspim2y30" path="res://branding/powerblock_logo.tscn" id="12_qvn4f"]
+[ext_resource type="FontFile" uid="uid://c3w555qsmlry6" path="res://assets/fonts/PT_Sans/PTSans-Bold.ttf" id="11_n70vs"]
+[ext_resource type="Script" uid="uid://8kssjede76i" path="res://addons/pbui/components/BetterTooltipComponent.gd" id="12_vj6np"]
+[ext_resource type="FontFile" uid="uid://jblgx5ew08hb" path="res://assets/fonts/Archivo_Black/ArchivoBlack-Regular.ttf" id="13_g1omr"]
+[ext_resource type="Script" uid="uid://bhupd0ududhmw" path="res://addons/pbui/Classes/signal_tigger.gd" id="13_iri28"]
+[ext_resource type="Script" uid="uid://bsjfgtpusbhv5" path="res://main_menu/intro_text.gd" id="14_kwfav"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_w276x"]
 shader = ExtResource("4_g1omr")
 shader_parameter/blur_lod = 2.5
+
+[sub_resource type="LabelSettings" id="LabelSettings_dfjjl"]
+font = ExtResource("11_n70vs")
+font_size = 32
+
+[sub_resource type="Resource" id="Resource_tr6y3"]
+script = ExtResource("13_iri28")
+signal_name = &"mouse_entered"
+signal_context = {
+"show": true,
+"text": "Play Level 1 to unlock!"
+}
+metadata/_custom_type_script = "uid://bhupd0ududhmw"
+
+[sub_resource type="Resource" id="Resource_iri28"]
+script = ExtResource("13_iri28")
+signal_name = &"mouse_exited"
+signal_context = {
+"show": false
+}
+metadata/_custom_type_script = "uid://bhupd0ududhmw"
+
+[sub_resource type="Resource" id="Resource_n70vs"]
+script = ExtResource("12_vj6np")
+signal_tiggers = Array[ExtResource("13_iri28")]([SubResource("Resource_tr6y3"), SubResource("Resource_iri28")])
+metadata/_custom_type_script = "uid://8kssjede76i"
 
 [sub_resource type="Shader" id="Shader_og6xe"]
 code = "shader_type canvas_item;
@@ -91,6 +121,22 @@ shader_parameter/radius_softness = 0.02
 shader_parameter/base_color = Color(1, 1, 1, 0)
 shader_parameter/line_color = Color(1, 1, 1, 1)
 
+[sub_resource type="LabelSettings" id="LabelSettings_ep78u"]
+font = ExtResource("13_g1omr")
+font_size = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tjb4j"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b1wwm"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dlbro"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u7238"]
+bg_color = Color(0, 0, 0, 1)
+
 [node name="MainMenu" type="Control" unique_id=2115803304]
 layout_mode = 3
 anchors_preset = 15
@@ -124,13 +170,14 @@ theme = ExtResource("3_mvfl2")
 
 [node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=397913708]
 material = SubResource("ShaderMaterial_w276x")
+custom_minimum_size = Vector2(504, 305)
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer" unique_id=1016366720]
+[node name="MM" type="VBoxContainer" parent="CenterContainer/PanelContainer" unique_id=1016366720]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1469306850]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer/MM" unique_id=1469306850]
 custom_minimum_size = Vector2(0, 200)
 layout_mode = 2
 theme_override_constants/margin_left = 20
@@ -138,16 +185,16 @@ theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/PanelContainer/VBoxContainer/MarginContainer" unique_id=2093175449]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/PanelContainer/MM/MarginContainer" unique_id=2093175449]
 layout_mode = 2
 texture = ExtResource("4_qvn4f")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="HSeparator" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=42314483]
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/PanelContainer/MM" unique_id=42314483]
 layout_mode = 2
 
-[node name="Play_f" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=208903504]
+[node name="Play_f" type="Button" parent="CenterContainer/PanelContainer/MM" unique_id=208903504]
 layout_mode = 2
 offset_transform_enabled = true
 text = "Play"
@@ -155,7 +202,7 @@ script = ExtResource("2_3f7m4")
 ui_components = Array[ExtResource("3_6tl50")]([ExtResource("5_t6bnd"), ExtResource("6_ia84y"), ExtResource("7_ia84y")])
 metadata/_custom_type_script = "uid://bseni81hgec0f"
 
-[node name="Settings_f" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=2048739237]
+[node name="Settings_f" type="Button" parent="CenterContainer/PanelContainer/MM" unique_id=2048739237]
 layout_mode = 2
 offset_transform_enabled = true
 text = "Settings"
@@ -163,7 +210,7 @@ script = ExtResource("2_3f7m4")
 ui_components = Array[ExtResource("3_6tl50")]([ExtResource("5_t6bnd"), ExtResource("6_ia84y"), ExtResource("7_ia84y")])
 metadata/_custom_type_script = "uid://bseni81hgec0f"
 
-[node name="Exit_f" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=959000940]
+[node name="Exit_f" type="Button" parent="CenterContainer/PanelContainer/MM" unique_id=959000940]
 layout_mode = 2
 offset_transform_enabled = true
 text = "Leave"
@@ -171,10 +218,72 @@ script = ExtResource("2_3f7m4")
 ui_components = Array[ExtResource("3_6tl50")]([ExtResource("5_t6bnd"), ExtResource("6_ia84y"), ExtResource("7_ia84y")])
 metadata/_custom_type_script = "uid://bseni81hgec0f"
 
+[node name="Levels" type="MarginContainer" parent="CenterContainer/PanelContainer" unique_id=1057114704]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_bottom = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/Levels" unique_id=1380552649]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/Levels/VBoxContainer" unique_id=1463249342]
+layout_mode = 2
+text = "Select a Level"
+label_settings = SubResource("LabelSettings_dfjjl")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/Levels/VBoxContainer" unique_id=1112769671]
+layout_mode = 2
+
+[node name="Tutorial" type="Button" parent="CenterContainer/PanelContainer/Levels/VBoxContainer/HBoxContainer" unique_id=494586237]
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+text = "Tutorial"
+script = ExtResource("2_3f7m4")
+ui_components = Array[ExtResource("3_6tl50")]([ExtResource("5_t6bnd"), ExtResource("6_ia84y"), ExtResource("7_ia84y")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
+[node name="L1" type="Button" parent="CenterContainer/PanelContainer/Levels/VBoxContainer/HBoxContainer" unique_id=786116976]
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+text = "Level 1"
+script = ExtResource("2_3f7m4")
+ui_components = Array[ExtResource("3_6tl50")]([ExtResource("5_t6bnd"), ExtResource("6_ia84y"), ExtResource("7_ia84y")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
+[node name="B" type="Button" parent="CenterContainer/PanelContainer/Levels/VBoxContainer/HBoxContainer" unique_id=2032058589]
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+disabled = true
+text = "Boss Fight"
+script = ExtResource("2_3f7m4")
+ui_components = Array[ExtResource("3_6tl50")]([ExtResource("5_t6bnd"), ExtResource("6_ia84y"), ExtResource("7_ia84y"), SubResource("Resource_n70vs")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
+[node name="Control" type="Control" parent="CenterContainer/PanelContainer/Levels/VBoxContainer" unique_id=717578039]
+custom_minimum_size = Vector2(0, 161.96)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Back" type="Button" parent="CenterContainer/PanelContainer/Levels/VBoxContainer" unique_id=2005915175]
+custom_maximum_size = Vector2(80, -1)
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+text = "Back"
+script = ExtResource("2_3f7m4")
+ui_components = Array[ExtResource("3_6tl50")]([ExtResource("5_t6bnd"), ExtResource("6_ia84y"), ExtResource("7_ia84y")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=659848042]
 stream = ExtResource("10_qvn4f")
 volume_db = -20.0
-autoplay = true
 bus = &"Music"
 
 [node name="Settings" type="CenterContainer" parent="." unique_id=989327782]
@@ -311,14 +420,39 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="PowerblockLogo" parent="Intro/CenterContainer" unique_id=1108953467 instance=ExtResource("12_qvn4f")]
-custom_minimum_size = Vector2(1152, 648)
+[node name="IntroText" type="Label" parent="Intro/CenterContainer" unique_id=1761728142]
 layout_mode = 2
+label_settings = SubResource("LabelSettings_ep78u")
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("14_kwfav")
+show_text = Array[String](["Warning:
+This game is quite hard!", "Music by Micah Bentley", "Powerblock2000
+presents..."])
+total_time = 11.29
 
-[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/Play_f" to="." method="_play"]
-[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/Settings_f" to="." method="_on_settings_pressed"]
-[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/Exit_f" to="." method="_leave"]
+[node name="StartWeb" type="Button" parent="." unique_id=1752101518]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_tjb4j")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_b1wwm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dlbro")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_u7238")
+text = "Click The Screen!"
+
+[connection signal="pressed" from="CenterContainer/PanelContainer/MM/Play_f" to="." method="_play"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/MM/Settings_f" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/MM/Exit_f" to="." method="_leave"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/Levels/VBoxContainer/HBoxContainer/Tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/Levels/VBoxContainer/HBoxContainer/L1" to="." method="_on_l_1_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/Levels/VBoxContainer/HBoxContainer/B" to="." method="_on_b_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/Levels/VBoxContainer/Back" to="." method="_on_back_pressed"]
 [connection signal="drag_ended" from="Settings/PanelContainer/MarginContainer/TabContainer/Audio/Volume" to="." method="_on_volume_drag_ended"]
 [connection signal="item_selected" from="Settings/PanelContainer/MarginContainer/TabContainer/Graphics/OptionButton" to="." method="_on_option_button_item_selected"]
 [connection signal="toggled" from="Settings/PanelContainer/MarginContainer/TabContainer/Cutscenes/SkipCutscenes" to="." method="_on_skip_cutscenes_toggled"]
 [connection signal="pressed" from="Settings/PanelContainer/Control/Close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="StartWeb" to="." method="_on_start_web_pressed"]

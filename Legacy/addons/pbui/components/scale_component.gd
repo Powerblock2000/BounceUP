@@ -11,7 +11,7 @@ func _init() -> void:
 
 var original_z : int = 0
 func triggered(_node : Control, _context: Dictionary) -> void:
-	if _node.get_parent() is Container:
+	if true:
 		_node.offset_transform_enabled
 		prefix = "offset_transform_"
 	else:

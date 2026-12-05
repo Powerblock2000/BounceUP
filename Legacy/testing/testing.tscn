@@ -10,8 +10,8 @@
 [ext_resource type="Texture2D" uid="uid://f6p3vvpd7w4l" path="res://assets/proto_textures/PNG/Orange/texture_04.png" id="8_4lyp1"]
 [ext_resource type="Texture2D" uid="uid://cph6yx8xsmo1o" path="res://assets/proto_textures/PNG/Purple/texture_04.png" id="9_ln4n1"]
 [ext_resource type="Texture2D" uid="uid://brlm0dtwl8t75" path="res://assets/proto_textures/PNG/Red/texture_04.png" id="10_oe8hc"]
-[ext_resource type="AudioStream" uid="uid://cgk4eroakq2t8" path="res://assets/music/bossish.mp3" id="11_f00xb"]
-[ext_resource type="AudioStream" uid="uid://c1llven28bpee" path="res://assets/music/Main track.mp3" id="12_cwvu3"]
+[ext_resource type="AudioStream" uid="uid://bm33q017kn1kn" path="res://assets/music/boss fighy.ogg" id="11_cwvu3"]
+[ext_resource type="AudioStream" uid="uid://drvxsgxafk71h" path="res://assets/music/new jazzgggggg.mp3" id="12_cwvu3"]
 [ext_resource type="Texture2D" uid="uid://dkt715wrxry0a" path="res://assets/proto_textures/PNG/Light/texture_04.png" id="13_cwvu3"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_uns7a"]
@@ -252,7 +252,7 @@ player_node = NodePath("../Player3D")
 follow_area = NodePath("../CSGBox3D2/BossZone")
 
 [node name="BossAudio" type="AudioStreamPlayer" parent="." unique_id=831116649 groups=["major_audio"]]
-stream = ExtResource("11_f00xb")
+stream = ExtResource("11_cwvu3")
 volume_db = -20.0
 bus = &"Music"
 

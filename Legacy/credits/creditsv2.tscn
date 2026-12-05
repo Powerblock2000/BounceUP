@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://chf27em50dbnc"]
+
+[ext_resource type="FontFile" uid="uid://jblgx5ew08hb" path="res://assets/fonts/Archivo_Black/ArchivoBlack-Regular.ttf" id="1_rjrm6"]
+[ext_resource type="Script" uid="uid://buqan1cvaowan" path="res://credits/credits_text.gd" id="2_rjrm6"]
+[ext_resource type="AudioStream" uid="uid://dtvfavvfs226u" path="res://assets/music/credits_theme/SYNTH CREDITS.ogg" id="3_16xxk"]
+[ext_resource type="Theme" uid="uid://c4lnbqsdtij6k" path="res://main_menu/MainTheme.tres" id="4_vlk1l"]
+[ext_resource type="Script" uid="uid://bseni81hgec0f" path="res://addons/pbui/Classes/pb_button.gd" id="5_17gdy"]
+[ext_resource type="Script" uid="uid://cjmxpwwnttea1" path="res://addons/pbui/Classes/ui_component.gd" id="6_emco3"]
+[ext_resource type="Resource" uid="uid://chmsrcrua2t8t" path="res://main_menu/pre_made_components/scale_component.tres" id="7_f48s2"]
+[ext_resource type="Resource" uid="uid://crvesx81n5ipd" path="res://main_menu/pre_made_components/sound_component.tres" id="8_fjo62"]
+[ext_resource type="Resource" uid="uid://dmi4dck4ed4vb" path="res://main_menu/pre_made_components/sound_mouse_pressed.tres" id="9_cnbjx"]
+
+[sub_resource type="Gradient" id="Gradient_emco3"]
+interpolation_mode = 2
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0.265, 0.6975, 1)
+colors = PackedColorArray(0.42629412, 0.22837256, 0.23217648, 1, 0.22745098, 0.21960784, 0.34509805, 1, 0.23682404, 0.22131646, 0.34560016, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_emco3"]
+gradient = SubResource("Gradient_emco3")
+fill_to = Vector2(1, 1)
+repeat = 2
+
+[sub_resource type="LabelSettings" id="LabelSettings_vlk1l"]
+font = ExtResource("1_rjrm6")
+font_size = 32
+
+[node name="Credits" type="Control" unique_id=610413438]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2012282803]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_emco3")
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1249228210]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer2" unique_id=1250107963]
+unique_name_in_owner = true
+layout_mode = 2
+columns = 5
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=553100375]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CreditsText" type="Label" parent="." unique_id=318212466]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -18.0
+offset_right = 250.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_vlk1l")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+script = ExtResource("2_rjrm6")
+show_text = Array[String](["Music composed by Micah Bentley", "Made for Hackclub Haven", "Assets from Kenney.nl", "Lead Developer: Powerblock2000", "Senior Programmer: Powerblock2000", "Systems design: Powerblock2000", "\"Banana Lord – Final Form\" (https://skfb.ly/pMTGF) by Sam Naot is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).", "Blur shader by Calfur", "Made with the Godot Game Engine", "Made on Linux", "Music made in FL studio", "Special thanks to my dog", "Powerblock2000 Presents....", "", "Bounce Up"])
+total_time = 60.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=502471097]
+stream = ExtResource("3_16xxk")
+volume_db = -20.0
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1639129071]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Control" type="Control" parent="MarginContainer" unique_id=743726762]
+layout_mode = 2
+
+[node name="cont" type="Button" parent="MarginContainer/Control" unique_id=2138329480]
+visible = false
+custom_minimum_size = Vector2(106, 0)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -53.0
+offset_top = -27.0
+offset_right = 53.0
+grow_horizontal = 2
+grow_vertical = 0
+offset_transform_enabled = true
+theme = ExtResource("4_vlk1l")
+text = "Continue"
+script = ExtResource("5_17gdy")
+ui_components = Array[ExtResource("6_emco3")]([ExtResource("7_f48s2"), ExtResource("8_fjo62"), ExtResource("9_cnbjx")])
+metadata/_custom_type_script = "uid://bseni81hgec0f"
+
+[connection signal="pressed" from="MarginContainer/Control/cont" to="CreditsText" method="_on_cont_pressed"]

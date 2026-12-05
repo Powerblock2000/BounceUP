@@ -1,6 +1,12 @@
 extends Node
 
 var skip_intro : bool = false
+var boss_unlocked : bool = false:
+	set(val):
+		boss_unlocked = val
+		var cfg : ConfigFile = ConfigFile.new()
+		cfg.set_value("boss", "unlocked", boss_unlocked)
+		cfg.save("user://boss.cfg")
 
 var skip_cutscenes : bool = false
 var volume : float = 100.0:
@@ -30,6 +36,18 @@ func slider_to_db(slider_value: float) -> float:
 	var db = 78.0 * pow(t, 2.0) - 72.0
 	
 	return db
+
+func chnage_to_next_level(level : int) -> void:
+	print("Changing scnee")
+	var path : String
+	if level != 3:
+		path = "res://levels/level_%s.tscn" % level
+	else:
+		path = "res://testing/testing.tscn"
+	
+	
+	var scene : PackedScene = await PBFuncs.load_in_bg(path)
+	get_tree().change_scene_to_packed(scene)
 
 func _ready() -> void:
 	_bus_index = AudioServer.get_bus_index("Master")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bm33q017kn1kn"
+path="res://.godot/imported/boss fighy.ogg-da78524c31b1e4ce26890312e02fa7f8.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/boss fighy.ogg"
+dest_files=["res://.godot/imported/boss fighy.ogg-da78524c31b1e4ce26890312e02fa7f8.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

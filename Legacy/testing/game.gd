@@ -23,6 +23,7 @@ func _ready() -> void:
 	if IntersceneSaveManager.has_gun:
 		enable_cutscene = false
 	
+	IntersceneSaveManager.boss_unlocked = true
 	
 	if player_3d:
 		setup_player.call_deferred()
@@ -50,4 +51,4 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 		for c in player_3d.get_logic().get_children():
 			if c.name == "DeathLogic":
 				IntersceneSaveManager.time = c.timer.time_elapsed
-		get_tree().change_scene_to_file.call_deferred("res://enemy/credits.tscn")
+				get_tree().change_scene_to_file.call_deferred("res://credits/creditsv2.tscn")

@@ -9,6 +9,8 @@ func _init(_set_up_on_ready : bool = true) -> void:
 	set_up_on_ready = _set_up_on_ready
 
 func _ready() -> void:
+	mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	
 	if set_up_on_ready:
 		_set_up_components()
 

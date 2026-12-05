@@ -1,0 +1,177 @@
+[gd_scene format=3 uid="uid://jri307xyo6xi"]
+
+[ext_resource type="Script" uid="uid://bacf3vnip7knq" path="res://levels/level_manager.gd" id="1_v5uil"]
+[ext_resource type="Texture2D" uid="uid://dryucu2fyoqmf" path="res://assets/proto_textures/PNG/Dark/texture_04.png" id="2_5722l"]
+[ext_resource type="Texture2D" uid="uid://ci3qv0ci7sanc" path="res://assets/skyboxes/Skyboxes/skybox-space-galaxy.png" id="2_ilhis"]
+[ext_resource type="Texture2D" uid="uid://mb8ikit1c6hq" path="res://assets/proto_textures/PNG/Green/texture_04.png" id="3_ilhis"]
+[ext_resource type="PackedScene" uid="uid://w8d0yxkpyuq" path="res://enemy/pet_enemy.tscn" id="4_ep78u"]
+[ext_resource type="PackedScene" uid="uid://b3pismn73ki68" path="res://character/player.tscn" id="5_5722l"]
+[ext_resource type="FontFile" uid="uid://clt52cvs2vum2" path="res://assets/fonts/Rammetto_One/RammettoOne-Regular.ttf" id="5_ep78u"]
+[ext_resource type="AudioStream" uid="uid://drvxsgxafk71h" path="res://assets/music/new jazzgggggg.mp3" id="8_dfjjl"]
+[ext_resource type="PackedScene" uid="uid://jnh2v35n7pbx" path="res://levels/item_template.tscn" id="9_at1ld"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_ep78u"]
+panorama = ExtResource("2_ilhis")
+energy_multiplier = 1.5
+
+[sub_resource type="Sky" id="Sky_x2m0a"]
+sky_material = SubResource("PanoramaSkyMaterial_ep78u")
+
+[sub_resource type="Environment" id="Environment_dfjjl"]
+background_mode = 2
+sky = SubResource("Sky_x2m0a")
+tonemap_mode = 4
+ssr_enabled = true
+ssao_enabled = true
+ssil_enabled = true
+glow_enabled = true
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.02
+volumetric_fog_albedo = Color(0.55455405, 0.55455387, 0.5545543, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dfjjl"]
+albedo_texture = ExtResource("2_5722l")
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ilhis"]
+size = Vector3(10, 2, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ep78u"]
+size = Vector3(10, 1, 20)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_at1ld"]
+albedo_texture = ExtResource("3_ilhis")
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sd18g"]
+size = Vector3(2, 2, 2)
+
+[node name="Level 2" type="Node3D" unique_id=584486542 node_paths=PackedStringArray("finish_area", "player_node", "finish_time_label_3d", "audio_stream_player")]
+script = ExtResource("1_v5uil")
+finish_area = NodePath("CSGCombiner3D/CSGBox3D6/Area3D")
+player_node = NodePath("Player3D")
+finish_time_label_3d = NodePath("CSGCombiner3D/CSGBox3D6/Label3D")
+next_level = 3
+audio_stream_player = NodePath("AudioStreamPlayer")
+metadata/_custom_type_script = "uid://bacf3vnip7knq"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=474084590]
+environment = SubResource("Environment_dfjjl")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=521599615]
+transform = Transform3D(1, 0, 0, 0, 0.99137306, 0.1310703, 0, -0.1310703, 0.99137306, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=617105306]
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1850538771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -25, 0)
+size = Vector3(10, 50, 20)
+material = SubResource("StandardMaterial3D_dfjjl")
+
+[node name="PetEnemy" parent="CSGCombiner3D/CSGBox3D" unique_id=1565795649 node_paths=PackedStringArray("player_node", "follow_area") groups=["TestingEnemies"] instance=ExtResource("4_ep78u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 25.75, -9)
+player_node = NodePath("../../../Player3D")
+follow_area = NodePath("../Area3D")
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D" unique_id=381781373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 26, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D/Area3D" unique_id=1360093104]
+shape = SubResource("BoxShape3D_ilhis")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1050319481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.470314, 32.13795, 0)
+size = Vector3(10, 5, 20)
+material = SubResource("StandardMaterial3D_dfjjl")
+
+[node name="Label3D" type="Label3D" parent="CSGCombiner3D/CSGBox3D6" unique_id=1676514674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24788356, 5.062565, 9.077156)
+billboard = 2
+text = "GOAL!"
+font = ExtResource("5_ep78u")
+font_size = 284
+outline_size = 127
+line_spacing = -150.0
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D6" unique_id=383624402]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D6/Area3D" unique_id=150178590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("BoxShape3D_ep78u")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1544614345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -22.3)
+size = Vector3(2, 2, 2)
+material = SubResource("StandardMaterial3D_at1ld")
+
+[node name="PetEnemy" parent="CSGCombiner3D/CSGBox3D2" unique_id=1867266223 node_paths=PackedStringArray("player_node", "follow_area") groups=["TestingEnemies"] instance=ExtResource("4_ep78u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+player_node = NodePath("../../../Player3D")
+follow_area = NodePath("../Area3D")
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D2" unique_id=780829852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D2/Area3D" unique_id=963713815]
+shape = SubResource("BoxShape3D_sd18g")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=316403397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.400001, 7.8120966, -32.899998)
+size = Vector3(2, 2, 2)
+material = SubResource("StandardMaterial3D_at1ld")
+
+[node name="PetEnemy" parent="CSGCombiner3D/CSGBox3D3" unique_id=239816803 node_paths=PackedStringArray("player_node", "follow_area") groups=["TestingEnemies"] instance=ExtResource("4_ep78u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+player_node = NodePath("../../../Player3D")
+follow_area = NodePath("../Area3D")
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D3" unique_id=1298752310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D3/Area3D" unique_id=573807213]
+shape = SubResource("BoxShape3D_sd18g")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1150877628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.900002, 14.526615, -25.299997)
+size = Vector3(2, 2, 2)
+material = SubResource("StandardMaterial3D_at1ld")
+
+[node name="PetEnemy" parent="CSGCombiner3D/CSGBox3D4" unique_id=960533627 node_paths=PackedStringArray("player_node", "follow_area") groups=["TestingEnemies"] instance=ExtResource("4_ep78u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+player_node = NodePath("../../../Player3D")
+follow_area = NodePath("../Area3D")
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D4" unique_id=2061765503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D4/Area3D" unique_id=2032294669]
+shape = SubResource("BoxShape3D_sd18g")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGCombiner3D" unique_id=942060256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.800001, 22.407974, -14.781019)
+size = Vector3(2, 2, 2)
+material = SubResource("StandardMaterial3D_at1ld")
+
+[node name="PetEnemy" parent="CSGCombiner3D/CSGBox3D5" unique_id=853000037 node_paths=PackedStringArray("player_node", "follow_area") groups=["TestingEnemies"] instance=ExtResource("4_ep78u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+player_node = NodePath("../../../Player3D")
+follow_area = NodePath("../Area3D")
+
+[node name="Area3D" type="Area3D" parent="CSGCombiner3D/CSGBox3D5" unique_id=788268134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CSGCombiner3D/CSGBox3D5/Area3D" unique_id=1438138403]
+shape = SubResource("BoxShape3D_sd18g")
+
+[node name="Player3D" parent="." unique_id=374208359 instance=ExtResource("5_5722l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4164524, 1.0000076, -0.20989507)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2050548240]
+stream = ExtResource("8_dfjjl")
+volume_db = -20.0
+
+[node name="ItemTemplate" parent="." unique_id=689522898 instance=ExtResource("9_at1ld")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9836424, 9.051815, -23.62337)
+load_on_ready = true
